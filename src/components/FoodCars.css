@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+.food-card__desc {
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.food-card__info h3 {
+  margin: 10px 0;
+  font-size: 1.25rem;
+  color: #050505;
+  font-weight: bold;
+}
+
+
+
+.btn-add-cart:hover {
+  background-color: #5a0000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
